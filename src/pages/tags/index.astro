@@ -13,6 +13,11 @@ import config from "@/config";
 const posts = await getCollection("posts", ({ data }) => !data.draft);
 const tags = getUniqueTags(posts);
 
+// 一级分类：仅展示站点点名配置、且当前有文章使用的标签
+const categories = config.categories.filter(cat =>
+  tags.some(({ tagName }) => tagName === cat)
+);
+
 const locale = Astro.currentLocale ?? config.site.lang;
 const t = useTranslations(locale);
 ---
@@ -23,6 +28,19 @@ const t = useTranslations(locale);
   <Breadcrumb />
 
   <Main pageTitle={t.pages.tagsTitle} pageDesc={t.pages.tagsDesc}>
+    {
+      categories.length > 0 && (
+        <section class="mb-10">
+          <h2 class="mb-3 text-xl font-semibold">{t.pages.categoriesTitle}</h2>
+          <ul class="flex flex-wrap gap-6">
+            {categories.map(cat => {
+              const match = tags.find(({ tagName }) => tagName === cat);
+              return match && <Tag {...match} />;
+            })}
+          </ul>
+        </section>
+      )
+    }
     <ul class="flex flex-wrap gap-6">
       {tags.map(({ tag, tagName }) => <Tag {tag} {tagName} />)}
     </ul>

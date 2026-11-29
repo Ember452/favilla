@@ -16,7 +16,9 @@ import BackButton from "./_components/BackButton.astro";
 import BackToTopButton from "./_components/BackToTopButton.astro";
 import AdjacentPostNav from "./_components/AdjacentPostNav.astro";
 import PostToc from "./_components/PostToc.astro";
+import Card from "@/components/Card.astro";
 import PostEnd from "@/custom/PostEnd.astro";
+import { postFilter } from "@/utils/postFilter";
 import config from "@/config";
 
 export async function getStaticPaths() {
@@ -101,6 +103,17 @@ const readingTimeLabel = tplStr(t.post.readingTime, {
   words: wordCount,
   minutes: readingMinutes,
 });
+
+// 相关文章：按共同标签数量排序，其次按发布时间取最新 3 篇
+const relatedPosts = (await getCollection("posts", post => postFilter(post)))
+  .filter(p => p.id !== post.id && p.data.tags.some(tag => tags.includes(tag)))
+  .sort(
+    (a, b) =>
+      b.data.tags.filter(tag => tags.includes(tag)).length -
+        a.data.tags.filter(tag => tags.includes(tag)).length ||
+      b.data.pubDatetime.valueOf() - a.data.pubDatetime.valueOf()
+  )
+  .slice(0, 3);
 
 let ogImageUrl: string | undefined;
 
@@ -207,6 +220,24 @@ const ogImage = ogImageUrl
     <hr class="my-8 border-dashed" />
 
     <AdjacentPostNav {prevPost} {nextPost} />
+
+    {
+      relatedPosts.length > 0 && (
+        <>
+          <hr class="my-8 border-dashed" />
+          <section aria-labelledby="related-posts">
+            <h2 id="related-posts" class="text-2xl font-semibold tracking-wide">
+              {t.post.relatedPosts}
+            </h2>
+            <ul>
+              {relatedPosts.map(data => (
+                <Card variant="h3" {...data} />
+              ))}
+            </ul>
+          </section>
+        </>
+      )
+    }
   </main>
   <Footer />
 </PostLayout>

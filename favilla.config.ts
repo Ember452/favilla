@@ -16,6 +16,8 @@ export default defineFavillaConfig({
     perPage: 4,
     perIndex: 4,
   },
+  // 一级分类：在标签页置顶展示，文章使用这些标签即自动归类
+  categories: ["技术", "开源", "随笔", "读书"],
   features: {
     lightAndDarkMode: true,
     dynamicOgImage: true,

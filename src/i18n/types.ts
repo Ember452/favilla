@@ -6,6 +6,8 @@ export interface UIStrings {
     about: string;
     archives: string;
     search: string;
+    projects: string;
+    links: string;
   };
   post: {
     publishedAt: string;
@@ -15,6 +17,7 @@ export interface UIStrings {
     sharePostViaEmail: string;
     tagLabel: string;
     readingTime: string;
+    relatedPosts: string;
     backToTop: string;
     /** Optional until v8, so older locale files still type-check. */
     tableOfContents?: string;
@@ -37,6 +40,7 @@ export interface UIStrings {
   footer: {
     copyright: string;
     allRightsReserved: string;
+    now: string;
   };
   pages: {
     tagTitle: string;
@@ -53,6 +57,15 @@ export interface UIStrings {
 
     searchTitle: string;
     searchDesc: string;
+
+    categoriesTitle: string;
+    categoriesDesc: string;
+
+    linksTitle: string;
+    linksDesc: string;
+
+    projectsTitle: string;
+    projectsDesc: string;
   };
   a11y: {
     skipToContent: string;

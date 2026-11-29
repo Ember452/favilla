@@ -8,6 +8,8 @@ export default {
     about: "About",
     archives: "Archives",
     search: "Search",
+    projects: "Projects",
+    links: "Links",
   },
   post: {
     publishedAt: "Published at",
@@ -17,6 +19,7 @@ export default {
     sharePostViaEmail: "Share this post via email",
     tagLabel: "Tags",
     readingTime: "≈ {{words}} words · {{minutes}} min read",
+    relatedPosts: "Related posts",
     backToTop: "Back to top",
     tableOfContents: "Table of contents",
     goBack: "Go back",
@@ -38,6 +41,7 @@ export default {
   footer: {
     copyright: "Copyright",
     allRightsReserved: "All rights reserved.",
+    now: "Now",
   },
   pages: {
     tagTitle: "Tag",
@@ -54,6 +58,15 @@ export default {
 
     searchTitle: "Search",
     searchDesc: "Search any article ...",
+
+    categoriesTitle: "Categories",
+    categoriesDesc: "Browse by topic.",
+
+    linksTitle: "Links",
+    linksDesc: "Blogs and sites I enjoy — feel free to exchange friend links.",
+
+    projectsTitle: "Projects",
+    projectsDesc: "Things I've built — source code lives on GitHub.",
   },
   a11y: {
     skipToContent: "Skip to content",

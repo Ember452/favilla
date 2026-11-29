@@ -17,6 +17,12 @@ Favilla 是拉丁语里的“余烬”，意思是将熄未熄的火星。它和
 
 本站是使用 [Astro](https://astro.build/) 构建的纯静态站点，部署在 Cloudflare Pages。文章用 Markdown 写作，通过 Git 提交发布，没有后端、没有数据库。
 
+## 更多
+
+- [项目](/projects/)——我做过的东西
+- [友链](/links/)——常去的地方
+- [近况](/now/)——最近在忙什么
+
 ## 联系我
 
 - GitHub：[@Ember452](https://github.com/Ember452)

@@ -101,6 +101,8 @@ interface ShareLink {
 
 interface FavillaConfig {
   site: SiteConfig;
+  /** 一级分类标签，在标签页置顶展示 */
+  categories?: string[];
   posts?: PostsConfig;
   features?: FeaturesConfig;
   /** Social profile links shown in header/footer */
@@ -126,6 +128,7 @@ type ResolvedSiteConfig = Required<
 
 export interface ResolvedFavillaConfig {
   site: ResolvedSiteConfig;
+  categories: string[];
   posts: Required<PostsConfig>;
   features: Required<FeaturesConfig>;
   socials: SocialLink[];

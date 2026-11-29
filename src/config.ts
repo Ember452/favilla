@@ -35,6 +35,7 @@ const config: ResolvedFavillaConfig = {
     search: userConfig.features?.search ?? "pagefind",
     toc: userConfig.features?.toc ?? true,
   },
+  categories: userConfig.categories ?? [],
   socials: userConfig.socials ?? [],
   shareLinks: userConfig.shareLinks ?? [],
 };

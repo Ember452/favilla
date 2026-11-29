@@ -8,6 +8,8 @@ export default {
     about: "关于",
     archives: "归档",
     search: "搜索",
+    projects: "项目",
+    links: "友链",
   },
   post: {
     publishedAt: "发布于",
@@ -16,13 +18,14 @@ export default {
     sharePostOn: "分享到 {{platform}}",
     sharePostViaEmail: "通过邮件分享",
     tagLabel: "标签",
+    readingTime: "约 {{words}} 字 · 预计 {{minutes}} 分钟",
+    relatedPosts: "相关文章",
     backToTop: "回到顶部",
     tableOfContents: "目录",
     goBack: "返回",
     editPage: "编辑此页",
     previousPost: "上一篇",
     nextPost: "下一篇",
-    readingTime: "约 {{words}} 字 · 预计 {{minutes}} 分钟",
   },
   pagination: {
     prev: "上一页",
@@ -38,6 +41,7 @@ export default {
   footer: {
     copyright: "版权所有",
     allRightsReserved: "保留所有权利。",
+    now: "近况",
   },
   pages: {
     tagTitle: "标签",
@@ -54,6 +58,15 @@ export default {
 
     searchTitle: "搜索",
     searchDesc: "搜索任意文章……",
+
+    categoriesTitle: "分类",
+    categoriesDesc: "按主题浏览。",
+
+    linksTitle: "友链",
+    linksDesc: "常去的地方，也欢迎交换友链。",
+
+    projectsTitle: "项目",
+    projectsDesc: "一些做过的东西，源码都在 GitHub。",
   },
   a11y: {
     skipToContent: "跳到正文",
