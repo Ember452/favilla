@@ -16,6 +16,7 @@ export default {
     sharePostOn: "Share this post on {{platform}}",
     sharePostViaEmail: "Share this post via email",
     tagLabel: "Tags",
+    readingTime: "≈ {{words}} words · {{minutes}} min read",
     backToTop: "Back to top",
     tableOfContents: "Table of contents",
     goBack: "Go back",

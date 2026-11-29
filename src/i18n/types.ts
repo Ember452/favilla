@@ -14,6 +14,7 @@ export interface UIStrings {
     sharePostOn: string;
     sharePostViaEmail: string;
     tagLabel: string;
+    readingTime: string;
     backToTop: string;
     /** Optional until v8, so older locale files still type-check. */
     tableOfContents?: string;

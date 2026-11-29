@@ -8,7 +8,7 @@ export default defineFavillaConfig({
     author: "ZhenHao Jiao",
     profile: "https://github.com/Ember452",
     ogImage: "default-og.jpg",
-    lang: "en",
+    lang: "zh",
     timezone: "Asia/Shanghai",
     dir: "ltr",
   },
